@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, ich bin Michael 👋
 
-<!--
-**michael-jahn-dev/michael-jahn-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend Engineer & Tech Lead aus dem Rhein-Main-Gebiet mit 15 Jahren Erfahrung.
 
-Here are some ideas to get you started:
+**Highlights**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧩 6 Monate Tech Lead des Porsche Design Systems (Web Components, Stencil.js, Playwright)
+- ⚡ Next.js-Architektur für den Porsche Connect Store: 5x schnellere Ladezeiten
+- 🅰️ Angular & React im Enterprise-Umfeld, Micro-Frontends, CI/CD
+
+**Stack:** TypeScript · Angular · RxJS · React · Next.js · Playwright · Jest
+
+[LinkedIn](https://www.linkedin.com/in/michael-jahn-a5b4b5113/)
