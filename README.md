@@ -4,9 +4,10 @@ Senior Frontend Engineer & Tech Lead aus dem Rhein-Main-Gebiet mit 15 Jahren Erf
 
 **Highlights**
 
-- 🧩 6 Monate Tech Lead des Porsche Design Systems (Web Components, Stencil.js, Playwright)
-- ⚡ Next.js-Architektur für den Porsche Connect Store: 5x schnellere Ladezeiten
-- 🅰️ Angular & React im Enterprise-Umfeld, Micro-Frontends, CI/CD
+- Produktmanagement für KI im Kundendialog und Contact Center bei KfW
+- 6 Monate Tech Lead des Porsche Design Systems (Web Components, Stencil.js, Playwright)
+- Next.js-Architektur für den Porsche Connect Store: 5x schnellere Ladezeiten
+- Angular & React im Enterprise-Umfeld, Micro-Frontends, CI/CD
 
 **Stack:** TypeScript · Angular · RxJS · React · Next.js · Playwright · Jest
 
