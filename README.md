@@ -1,6 +1,6 @@
 ### Hi, ich bin Michael 👋
 
-Senior Frontend Engineer & Tech Lead aus dem Rhein-Main-Gebiet mit 15 Jahren Erfahrung.
+Senior Frontend Engineer, Tech Lead & Produktmanager aus dem Rhein-Main-Gebiet mit 15 Jahren Erfahrung.
 
 **Highlights**
 
